@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "devDependencies": {
+    "jsdom": "^27.4.0",
     "prettier": "^3.7.4"
   }
 }
